@@ -1,13 +1,13 @@
 # Hi, I'm Prithvi Raj Sanotiya 👋
 
 ### 🔹 About Me
-Web developer and tech enthusiast working with **PHP, JavaScript, HTML, CSS, Video.js, and JWPlayer**.  
+Web developer and tech enthusiast working with **PHP, Python, HTML, CSS, Video.js, and JWPlayer**.  
 Focused on **video streaming, APIs, and scalable web apps**.
 
 ---
 
 ### 🛠️ Tech Stack
-- HTML, CSS, JavaScript  
+- HTML, CSS, PHP 
 - PHP, Node.js  
 - Video.js, JWPlayer, HLS/MP4  
 - Docker, GitHub Actions  
